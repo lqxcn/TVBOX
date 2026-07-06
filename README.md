@@ -1,2 +1,13 @@
-# TVBOX
-收集BOX接口
+# TVBOX接口
+点播接口
+饭太硬      http://www.饭太硬.cc/tv
+饭太硬      http://www.饭太硬.net/tv
+饭太硬      https://raw.atomgit.com/xxxooo/fan/blobs/cef5f441c422cffe4852e0fc8b102f9be6d2bb2b/in.bmp   江苏备用
+肥猫        https://jk.catvod.site/
+肥猫        https://bjq.catvod.site/
+王二小      http://tvbox.王二小放牛娃.top
+潇洒        https://9877.kstore.space/ONE/one.json
+驸马        http://fmys.top/fmys.json
+极客小盒    https://gist.githubusercontent.com/ph7368/905ad3256f462dc6281acb00ca40a4fe/raw/XH.txt
+裤佬        https://codeberg.org/Jsnzkpg/Jsnzkpg/raw/branch/Jsnzkpg/Jsnzkpg2
+欧哥        https://tv.nxog.top/
