@@ -6,7 +6,7 @@
 肥猫        https://jk.catvod.site/
 肥猫        https://bjq.catvod.site/
 王二小      http://tvbox.王二小放牛娃.top
-潇洒        https://9877.kstore.space/ONE/one.json
+潇洒        https://9877.kstore.space/one.json
 驸马        http://fmys.top/fmys.json
 极客小盒    https://gist.githubusercontent.com/ph7368/905ad3256f462dc6281acb00ca40a4fe/raw/XH.txt
 裤佬        https://codeberg.org/Jsnzkpg/Jsnzkpg/raw/branch/Jsnzkpg/Jsnzkpg2
