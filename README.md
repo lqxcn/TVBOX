@@ -10,7 +10,7 @@
   驸马        http://fmys.top/fmys.json  
   极客小盒    https://gist.githubusercontent.com/ph7368/905ad3256f462dc6281acb00ca40a4fe/raw/XH.txt  
   裤佬        https://gh-proxy.com/https://raw.githubusercontent.com/Jsnzkpg/Jsnzkpg/Jsnzkpg/Jsnzkpg  
-              https://codeberg.org/Jsnzkpg/Jsnzkpg/src/branch/Jsnzkpg/Jsnzkpg
+              https://codeberg.org/Jsnzkpg/Jsnzkpg/src/branch/Jsnzkpg/Jsnzkpg  
   欧哥        https://tv.nxog.top/  
 
   
