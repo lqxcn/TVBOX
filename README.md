@@ -17,4 +17,15 @@
 
   #直播接口  
   裤佬  https://live.445569.xyz/live.m3u  
+  日后  http://rihou.cc:555/gggg.nzk  
+  
+  抖音  https://douyin.445569.xyz/live.m3u  
+  体育  https://sports.445569.xyz/all.m3u  
+  快手  https://kuaishou.445569.xyz/list.m3u  
+  Twitch直播  https://twitch.445569.xyz/live.m3u  
+  TikTok直播  https://tiktok.445569.xyz/live.m3u  
+  松果赛事  https://sgty.pages.dev/live.m3u  
+  虎牙  http://nn.7x9d.cn/xz/虎牙.php  
+  斗鱼  http://nn.7x9d.cn/xz/斗鱼.php
+  歪歪  http://nn.7x9d.cn/xz/yy.php
   
