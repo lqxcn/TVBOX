@@ -10,10 +10,11 @@
   驸马        http://fmys.top/fmys.json  
   极客小盒    https://gist.githubusercontent.com/ph7368/905ad3256f462dc6281acb00ca40a4fe/raw/XH.txt  
   裤佬        https://gh-proxy.com/https://raw.githubusercontent.com/Jsnzkpg/Jsnzkpg/Jsnzkpg/Jsnzkpg  
-              https://codeberg.org/Jsnzkpg/Jsnzkpg/src/branch/Jsnzkpg/Jsnzkpg  
+  裤佬备用    https://codeberg.org/Jsnzkpg/Jsnzkpg/src/branch/Jsnzkpg/Jsnzkpg  
   欧哥        https://tv.nxog.top/  
+  鱼佬        https://www.252035.xyz/z/FongMi.json  
+  鱼佬备用    https://cnb.cool/fish2018/xs/-/git/raw/main/api.json
 
-  
   #直播接口  
   裤佬  https://live.445569.xyz/live.m3u  
   
