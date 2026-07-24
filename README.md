@@ -26,6 +26,6 @@
   TikTok直播  https://tiktok.445569.xyz/live.m3u  
   松果赛事  https://sgty.pages.dev/live.m3u  
   虎牙  http://nn.7x9d.cn/xz/虎牙.php  
-  斗鱼  http://nn.7x9d.cn/xz/斗鱼.php
+  斗鱼  http://nn.7x9d.cn/xz/斗鱼.php  
   歪歪  http://nn.7x9d.cn/xz/yy.php
   
